@@ -22,7 +22,8 @@ Key Features
 
 Live Demo
 
-Coming soon!
+Try the chatbot here: 
+[Multi-LLM AI Chatbot](https://multi-llm-chatbot-abhipsa.streamlit.app/)
 
 Getting Started
 
